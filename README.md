@@ -2,6 +2,9 @@
 
 A fast JavaScript unminifier/beautifier CLI tool written in Rust using SWC parser.
 
+## caution
+this is ai generated code, using copilot cli. 
+
 ## Features
 
 - Fetch and unminify JavaScript from URLs
@@ -66,6 +69,4 @@ unminijs --file ./dist/bundle.min.js --output ./dist/bundle.js
 unminijs --code "const a=(x)=>x*2;console.log(a(5));"
 ```
 
-## License
-
-MIT
+owned by [nk4dev](https://nk4dev.github.io/g)
